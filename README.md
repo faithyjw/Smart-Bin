@@ -7,6 +7,7 @@ Designed and built a smart waste collection bin that monitors its own environmen
 - Role: IoT Engineer
 - Software: Arduino IDE, C++, ThingSpeak, Blynk
 - Hardware: ESP32 microcontroller, HC-SR04, DHT11, micro servo motor, piezo buzzer, resistors (220Ω), LEDs, and RGB LED
+- Demonstration: [video](https://youtu.be/Y1JjExzuTtk)
 
 ## Project Scope
 To build a smart waste collection system that is able to send out notifications, display its data on the actuators, i.e. the Light-Emitting Diodes (LEDs), the Red, Green, Blue LED (RGB LED) and more, additionally send its information to a cloud-based analytics platform.
