@@ -75,5 +75,5 @@ To build a smart waste collection system that is able to send out notifications,
     - Serial monitor: Status of bin: Half-full
   - Red LED turns off
 
-**Additional Feature**
+<ins>**Additional Feature**</ins><br>
 Without any condition, the user gets to customize the colour of the RGB LED (or the “nose” of the smart trash bin since it has been placed underneath the HC-SR04A, it looks like a “face”).
