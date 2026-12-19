@@ -1,6 +1,7 @@
 # Smart-Bin
 
 ## Overview
+(images/end-product.png)
 Designed and built a smart waste collection bin that monitors its own environment, alerts users when it needs attention, and sends real-time data to the cloud for tracking.
 - Duration: Feb 2022
 - Role: IoT Engineer
