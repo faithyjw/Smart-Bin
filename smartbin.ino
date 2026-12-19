@@ -76,7 +76,7 @@ void loop() {
     Blynk.setProperty(V4, "color", "#D3435C");  //change Blynk's LED to red 
     Blynk.notify("Hey, your bin has a high temperature!");  //Blynk Phone Notification 
     //Blynk Email Notification 
-    Blynk.email("yeofaith8@gmail.com", "Temperature of Smart Bin", "Hey, please check on your smart bin...A high temperature has been detected! Be careful.");     digitalWrite(ledblue, HIGH);  //LED blue will light up 
+    Blynk.email("faith@gmail.com", "Temperature of Smart Bin", "Hey, please check on your smart bin...A high temperature has been detected! Be careful.");     digitalWrite(ledblue, HIGH);  //LED blue will light up 
     Serial.print("Temperature is high: "); //Printing in Serial Monitor     Serial.println(t);  //Printing in Serial Monitor     ledcWriteTone(0,800); //Piezo buzzer will emit a "siren" noise     delay(1000);     uint8_t octave = 1;     ledcWriteNote(0,NOTE_C,octave);       delay(1000); 
     }     else{     ledcWriteTone(0, 0); // Piezo buzzer will be quiet led1.on();  //Blynk's LED turn on 
 Blynk.setProperty(V4, "color", "#23C48E"); //change Blynk's LED back to green 
@@ -91,7 +91,7 @@ Blynk.setProperty(V4, "color", "#23C48E"); //change Blynk's LED back to green
       led2.on();  //Blynk's LED turn on 
       Blynk.setProperty(V5, "color", "#04C0F8"); //change blynk led back to blue 
       //Blynk Email Notification 
-      Blynk.email("yeofaith8@gmail.com", "Humidity of Smart Bin", "Hi, your bin has a low humidity. It isn't stinky! Great:)");  //Blynk Email Notification       digitalWrite(ledgreen, LOW); //LED green will not light up 
+      Blynk.email("faith@gmail.com", "Humidity of Smart Bin", "Hi, your bin has a low humidity. It isn't stinky! Great:)");  //Blynk Email Notification       digitalWrite(ledgreen, LOW); //LED green will not light up 
       Serial.print("Humidity is low: ");  //Printing in serial monitor 
       Serial.println(h);  //Printing in serial monitor 
       } 
@@ -128,14 +128,14 @@ WidgetLCD lcd(V1);  //Blynk's LCD     digitalWrite(trigpin2, LOW); // clears the
     //Ultrasonic B Output     if(distance2 <3){ //distance is less than 3     lcd.clear(); //Clear the Blynk's LCD(from any previous text)     lcd.print(0,0, "Status:Full"); //Displaying on Blynk LCD first row     lcd.print(0,1, "Clear the trash!"); //Displaying on Blynk LCD second row 
     Blynk.notify("Hello, please remember to empty your bin!:D");  //Blynk Phone Notification 
     //Blynk Email Notification 
-    Blynk.email("yeofaith8@gmail.com", "Status of Smart Bin", "Hello, your bin is full! Please empty it :D"); 
+    Blynk.email("faith@gmail.com", "Status of Smart Bin", "Hello, your bin is full! Please empty it :D"); 
     Serial.println("Status of bin: Full"); //Printing in Serial Monitor     digitalWrite(ledred, HIGH); //LED red turns on 
     } 
     else if (distance2 >10){     lcd.clear(); //Clear the Blynk's LCD(from any previous text)     lcd.print(0,0, "Status:Empty"); //Displaying on Blynk LCD first row     lcd.print(0,1, "It's clean!"); //Displaying on Blynk LCD second row Serial.println("Status of bin: Empty");  //Printing in Serial Monitor digitalWrite(ledred, LOW); //LED red doesn't turn on 
     }else{     lcd.clear(); //Clear the Blynk's LCD(from any previous text)     lcd.print(0,0, "Status:Half-full"); //Displaying on Blynk LCD first row     lcd.print(0,1, "Reaching limit!"); //Displaying on Blynk LCD second row 
     Blynk.notify("Hey, your bin is reaching its limit :/"); //Blynk Phone Notification 
     //Blynk Email Notification 
-    Blynk.email("yeofaith8@gmail.com", "Status of Smart Bin", "Hey, your bin is going to be full soon :/"); 
+    Blynk.email("faith@gmail.com", "Status of Smart Bin", "Hey, your bin is going to be full soon :/"); 
     Serial.println("Status of bin: Half-full"); //Printing in Serial Monitor     digitalWrite(ledred, LOW);  //LED red doesn't turn on 
     } 
  
