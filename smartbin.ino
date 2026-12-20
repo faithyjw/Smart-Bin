@@ -243,5 +243,3 @@ void loop() {
       client.stop(); 
       delay(1000); // thingspeak needs minimum 15 sec delay between updates, i've set it to 30 seconds 
 } 
-
-do not edit or add on to the code. help me format it only
