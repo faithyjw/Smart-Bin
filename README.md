@@ -10,7 +10,7 @@ Designed and built a smart waste collection bin that monitors its own environmen
 - Demonstration: [video](https://youtu.be/Y1JjExzuTtk)
 
 ## Project Scope
-To build a smart waste collection system that is able to send out notifications, display its data on the actuators and send its information to a cloud-based analytics platform.
+To build a smart waste collection system that is able to send out notifications, display data on actuators, and send information to a cloud-based analytics platform.
 
 ## Project Features
 ### DHT11 (Temperature)
